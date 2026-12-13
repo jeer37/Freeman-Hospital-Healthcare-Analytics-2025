@@ -1,0 +1,14 @@
+domain,measure,value,unit,benchmark,lower,upper,start_date,end_date,comparison,facility_id,source
+Infections,Central line bloodstream infection,0.443,SIR,1,0.141,1.068,2025-01-01,2025-12-31,No different from national benchmark,260137,https://hospitalqualitydata.org/hospitals/260137
+Infections,Catheter urinary tract infection,0.813,SIR,1,0.258,1.96,2025-01-01,2025-12-31,No different from national benchmark,260137,https://hospitalqualitydata.org/hospitals/260137
+Infections,Colon surgery infection,1.614,SIR,1,0.513,3.894,2025-01-01,2025-12-31,No different from national benchmark,260137,https://hospitalqualitydata.org/hospitals/260137
+Infections,Abdominal hysterectomy infection,2.722,SIR,1,0.692,7.409,2025-01-01,2025-12-31,No different from national benchmark,260137,https://hospitalqualitydata.org/hospitals/260137
+Infections,MRSA bloodstream infection,0.916,SIR,1,0.291,2.21,2025-01-01,2025-12-31,No different from national benchmark,260137,https://hospitalqualitydata.org/hospitals/260137
+Infections,C. difficile infection,0.954,SIR,1,0.543,1.563,2025-01-01,2025-12-31,No different from national benchmark,260137,https://hospitalqualitydata.org/hospitals/260137
+Readmissions,Heart attack,13.7,percent,,,,2023-07-01,2025-06-30,Not assessed here,260137,https://hospitalqualitydata.org/hospitals/260137
+Readmissions,CABG,9,percent,,,,2023-07-01,2025-06-30,Not assessed here,260137,https://hospitalqualitydata.org/hospitals/260137
+Readmissions,COPD,21.2,percent,,,,2023-07-01,2025-06-30,Not assessed here,260137,https://hospitalqualitydata.org/hospitals/260137
+Readmissions,Heart failure,21.1,percent,,,,2023-07-01,2025-06-30,Not assessed here,260137,https://hospitalqualitydata.org/hospitals/260137
+Readmissions,Hip/knee replacement,6.1,percent,,,,2023-07-01,2025-06-30,Not assessed here,260137,https://hospitalqualitydata.org/hospitals/260137
+Readmissions,Pneumonia,17.9,percent,,,,2023-07-01,2025-06-30,Not assessed here,260137,https://hospitalqualitydata.org/hospitals/260137
+Experience,Patient survey summary,3,stars,,,,2025-01-01,2025-12-31,Not assessed here,260137,https://hospitalqualitydata.org/hospitals/260137

@@ -1,0 +1,52 @@
+Coverage
+(('domain', None, None, None, None, None, None), ('measures', None, None, None, None, None, None))
+('Experience', 1)
+('Infections', 6)
+('Readmissions', 6)
+
+Duplicate check
+(('domain', None, None, None, None, None, None), ('measure', None, None, None, None, None, None), ('n', None, None, None, None, None, None))
+
+
+Calendar 2025
+(('measure', None, None, None, None, None, None), ('value', None, None, None, None, None, None), ('unit', None, None, None, None, None, None))
+('Central line bloodstream infection', 0.443, 'SIR')
+('Catheter urinary tract infection', 0.813, 'SIR')
+('Colon surgery infection', 1.614, 'SIR')
+('Abdominal hysterectomy infection', 2.722, 'SIR')
+('MRSA bloodstream infection', 0.916, 'SIR')
+('C. difficile infection', 0.954, 'SIR')
+('Patient survey summary', 3.0, 'stars')
+
+Infection gaps
+(('measure', None, None, None, None, None, None), ('value', None, None, None, None, None, None), ('gap', None, None, None, None, None, None), ('comparison', None, None, None, None, None, None))
+('Abdominal hysterectomy infection', 2.722, 1.722, 'No different from national benchmark')
+('Colon surgery infection', 1.614, 0.614, 'No different from national benchmark')
+('C. difficile infection', 0.954, -0.046, 'No different from national benchmark')
+('MRSA bloodstream infection', 0.916, -0.084, 'No different from national benchmark')
+('Catheter urinary tract infection', 0.813, -0.187, 'No different from national benchmark')
+('Central line bloodstream infection', 0.443, -0.557, 'No different from national benchmark')
+
+Intervals
+(('measure', None, None, None, None, None, None), ('interval_check', None, None, None, None, None, None))
+('Central line bloodstream infection', 'Includes benchmark')
+('Catheter urinary tract infection', 'Includes benchmark')
+('Colon surgery infection', 'Includes benchmark')
+('Abdominal hysterectomy infection', 'Includes benchmark')
+('MRSA bloodstream infection', 'Includes benchmark')
+('C. difficile infection', 'Includes benchmark')
+
+Readmission rank
+(('measure', None, None, None, None, None, None), ('value', None, None, None, None, None, None), ('rank', None, None, None, None, None, None))
+('COPD', 21.2, 1)
+('Heart failure', 21.1, 2)
+('Pneumonia', 17.9, 3)
+('Heart attack', 13.7, 4)
+('CABG', 9.0, 5)
+('Hip/knee replacement', 6.1, 6)
+
+Period check
+(('domain', None, None, None, None, None, None), ('start_date', None, None, None, None, None, None), ('end_date', None, None, None, None, None, None))
+('Infections', '2025-01-01', '2025-12-31')
+('Readmissions', '2023-07-01', '2025-06-30')
+('Experience', '2025-01-01', '2025-12-31')

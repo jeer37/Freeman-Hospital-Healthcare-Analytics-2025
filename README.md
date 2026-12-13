@@ -1,5 +1,8 @@
 # Freeman West | Healthcare Quality Analytics
 Independent portfolio case study | CCN 260137
+## Dashboard Preview
+
+![Healthcare Analytics Dashboard](Dashboard.png)
 
 ## Findings
 Six calendar-2025 infection ratios: two point estimates exceed 1.0, but all six reported intervals include 1.0. None is classified as different from the national benchmark. Hysterectomy and colon surgery have the largest point-estimate gaps; uncertainty is substantial. COPD (21.2%) and heart failure (21.1%) have the highest displayed condition-specific readmission rates, not proof of poor comparative performance. Patient survey summary is 3/5 stars for calendar 2025.
